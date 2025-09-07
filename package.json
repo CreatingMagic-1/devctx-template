@@ -1,0 +1,26 @@
+{
+  "name": "devctx",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "devctx": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "scan": "ts-node src/scan.ts",
+    "docs": "ts-node src/docs.ts",
+    "push": "ts-node src/push.ts",
+    "all": "npm run scan && npm run docs && npm run push",
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.2",
+    "ts-morph": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
